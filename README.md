@@ -1,4 +1,4 @@
-# Grade Calculator
+# grade calculator
 
 A Python-based GPA calculator that computes weighted Grade Point Average (GPA) using a 5-point grading system.
 
