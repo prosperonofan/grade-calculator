@@ -63,10 +63,10 @@ Where:
 ## Screenshots
 
 ### Screenshot 1
-![Grade Calculator](screenshots/grade-calculator.png)
+![Grade Calculator](screenshot/grade-calculator.png)
 
 ### Screenshot 2
-![Grade Calculator](screenshots/grade-calculator-1.png)
+![Grade Calculator](screenshot/grade-calculator-1.png)
 
 ## Author
 
