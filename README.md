@@ -60,6 +60,14 @@ Where:
 
 **Total Grade Points = Σ (Grade Point × Course Unit)**
 
+## Screenshots
+
+### Screenshot 1
+![Grade Calculator](screenshots/grade-calculator.png)
+
+### Screenshot 2
+![Grade Calculator](screenshots/grade-calculator-1.png)
+
 ## Author
 
 Onofan Prosper Ude
